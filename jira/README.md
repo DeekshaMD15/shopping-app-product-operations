@@ -24,7 +24,7 @@ Use Jira to organise customer issues, prioritise work and monitor task progress 
 - Low – Less urgent improvements
 
 ## Evidence
-Jira board screenshots and task details will be added here after completing the practical exercise.
+
 
 **Status:** In Progress
 ## Jira Kanban Board – Project Evidence
