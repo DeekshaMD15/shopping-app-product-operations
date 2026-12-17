@@ -27,3 +27,16 @@ Use Jira to organise customer issues, prioritise work and monitor task progress 
 Jira board screenshots and task details will be added here after completing the practical exercise.
 
 **Status:** In Progress
+## Jira Kanban Board – Project Evidence
+
+The following screenshot shows the Jira Kanban board used to manage and track customer issues.
+
+![Jira Kanban Board](jira-kanban-board.png)
+
+### Workflow Summary
+- Created and organised customer issue tasks.
+- Set priorities based on customer impact.
+- Tracked tasks across To Do, In Progress, In Review and Done.
+- Monitored work progress using the Kanban board.
+
+**Tool:** Jira
