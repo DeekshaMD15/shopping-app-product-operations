@@ -61,8 +61,7 @@ The objective is to organise these complaints and coordinate their resolution th
 - Project coordination
 - Product Operations fundamentals
 
-## Project Status
-In Progress
+
 
 ---
 **Created as a practical portfolio project to demonstrate Product Operations and project coordination skills.**
@@ -89,4 +88,30 @@ Used Jira Kanban to create, prioritise and monitor customer-related tasks.
 ![Jira Kanban Board](jira/jira-kanban-board.png)
 
 ![Excel Customer Feedback Dashboard](excel-dashboard.png)
+## Key Deliverables
+
+- Customer Feedback Tracker using Microsoft Excel
+- Customer complaint categorisation and priority analysis
+- Excel dashboard with KPI metrics and charts
+- Jira Kanban board for task tracking
+- Project Status Report with issue summaries and follow-up recommendations
+
+## Tools Used
+
+- Microsoft Excel
+- Jira
+- GitHub
+
+## Skills Demonstrated
+
+- Customer Feedback Management
+- Issue Prioritisation
+- Project Coordination
+- Task Tracking
+- Dashboard Reporting
+- Documentation and Communication
+
+## Project Status
+
+Completed practical portfolio project using simulated shopping app customer complaints.
 
