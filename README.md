@@ -66,3 +66,27 @@ In Progress
 
 ---
 **Created as a practical portfolio project to demonstrate Product Operations and project coordination skills.**
+## Excel Customer Feedback Dashboard
+
+Created an Excel-based dashboard to track and analyse customer complaints for a simulated shopping application.
+
+### Features
+- Customer feedback tracker with 10 sample complaints.
+- Categorisation of issues into Payment, Tracking, Technical and Notification.
+- Priority classification using conditional formatting.
+- Issue status tracking: Open, In Progress and Resolved.
+- KPI dashboard showing total feedback and issue status.
+- Category-wise complaint analysis using charts.
+- Project insights to support prioritisation and follow-up.
+
+### Project Files
+- [Excel Customer Feedback Tracker and Dashboard](Shopping_App_Product_Operations.xlsx)
+- [Excel Dashboard Screenshot](excel-dashboard.png)
+
+### Jira Project Management
+Used Jira Kanban to create, prioritise and monitor customer-related tasks.
+
+![Jira Kanban Board](jira/jira-kanban-board.png)
+
+![Excel Customer Feedback Dashboard](excel-dashboard.png)
+
